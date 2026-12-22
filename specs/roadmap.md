@@ -10,7 +10,7 @@ One branch and one pull request per phase. Phases are small on purpose: each one
 ### Phase 1: Local services (Tue 22 Dec) ✅
 - Postgres and n8n in Docker Compose, `.env.example` and the README quick start
 
-### Phase 2: Prepared n8n workflow (Tue 22 Dec)
+### Phase 2: Prepared n8n workflow (Tue 22 Dec) ✅
 - `n8n/collect-news.json`, the API contract the backend is built against; imported and run in Phase 16
 
 ### Phase 3: Prepared Terraform config (Tue 22 Dec)
