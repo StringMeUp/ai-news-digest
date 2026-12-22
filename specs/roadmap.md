@@ -13,7 +13,7 @@ One branch and one pull request per phase. Phases are small on purpose: each one
 ### Phase 2: Prepared n8n workflow (Tue 22 Dec) ✅
 - `n8n/collect-news.json`, the API contract the backend is built against; imported and run in Phase 16
 
-### Phase 3: Prepared Terraform config (Tue 22 Dec)
+### Phase 3: Prepared Terraform config (Tue 22 Dec) ✅
 - `infra/main.tf` for Render, checked with `terraform fmt` and `validate`; applied in Phase 10
 
 ### Phase 4: Backend skeleton (Wed 23 Dec)
