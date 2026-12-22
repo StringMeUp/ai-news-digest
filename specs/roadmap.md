@@ -4,7 +4,7 @@ One branch and one pull request per phase. Phases are small on purpose: each one
 
 ## Foundation
 
-### Phase 0: Constitution (Tue 22 Dec)
+### Phase 0: Constitution (Tue 22 Dec) ✅
 - `specs/` (mission, tech stack, roadmap) and `CLAUDE.md`
 
 ### Phase 1: Local services (Tue 22 Dec)
