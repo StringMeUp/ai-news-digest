@@ -7,7 +7,7 @@ One branch and one pull request per phase. Phases are small on purpose: each one
 ### Phase 0: Constitution (Tue 22 Dec) ✅
 - `specs/` (mission, tech stack, roadmap) and `CLAUDE.md`
 
-### Phase 1: Local services (Tue 22 Dec)
+### Phase 1: Local services (Tue 22 Dec) ✅
 - Postgres and n8n in Docker Compose, `.env.example` and the README quick start
 
 ### Phase 2: Prepared n8n workflow (Tue 22 Dec)
